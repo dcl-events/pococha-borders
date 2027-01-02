@@ -1,7 +1,7 @@
 {
   "closingTimes": {
     "22": {
-      "latestDate": "2026-12-31",
+      "latestDate": "2027-01-01",
       "byDate": {
         "2026-07-29": [
           {
@@ -32340,11 +32340,165 @@
             "borderNormal": 288,
             "borderLower": 284
           }
+        ],
+        "2027-01-01": [
+          {
+            "date": "2027-01-01",
+            "rank": "S6",
+            "borderTop": 3581226,
+            "borderUpper": 1848143,
+            "borderNormal": 939705,
+            "borderLower": 544474
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S5",
+            "borderTop": 1447526,
+            "borderUpper": 1080111,
+            "borderNormal": 436230,
+            "borderLower": 54195
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S4",
+            "borderTop": 1522761,
+            "borderUpper": 1000467,
+            "borderNormal": 555651,
+            "borderLower": 34218
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S3",
+            "borderTop": 1294536,
+            "borderUpper": 935506,
+            "borderNormal": 502009,
+            "borderLower": 127460
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S2",
+            "borderTop": 1076986,
+            "borderUpper": 857524,
+            "borderNormal": 431761,
+            "borderLower": 289881
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S1",
+            "borderTop": 859437,
+            "borderUpper": 645998,
+            "borderNormal": 366560,
+            "borderLower": 55135
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "A3",
+            "borderTop": 769868,
+            "borderUpper": 573830,
+            "borderNormal": 330198,
+            "borderLower": 314879
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "A2",
+            "borderTop": 611735,
+            "borderUpper": 501663,
+            "borderNormal": 270832,
+            "borderLower": 150412
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "A1",
+            "borderTop": 533917,
+            "borderUpper": 413933,
+            "borderNormal": 235181,
+            "borderLower": 218552
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "B3",
+            "borderTop": 498170,
+            "borderUpper": 374573,
+            "borderNormal": 193998,
+            "borderLower": 133067
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "B2",
+            "borderTop": 456357,
+            "borderUpper": 329676,
+            "borderNormal": 164495,
+            "borderLower": 112832
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "B1",
+            "borderTop": 339961,
+            "borderUpper": 252731,
+            "borderNormal": 136124,
+            "borderLower": 115191
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "C3",
+            "borderTop": 258180,
+            "borderUpper": 197913,
+            "borderNormal": 85805,
+            "borderLower": 63702
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "C2",
+            "borderTop": 195378,
+            "borderUpper": 130851,
+            "borderNormal": 60001,
+            "borderLower": 55142
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "C1",
+            "borderTop": 132557,
+            "borderUpper": 83406,
+            "borderNormal": 38102,
+            "borderLower": 38010
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "D3",
+            "borderTop": 75365,
+            "borderUpper": 50589,
+            "borderNormal": 13590,
+            "borderLower": 13447
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "D2",
+            "borderTop": 38666,
+            "borderUpper": 23498,
+            "borderNormal": 7980,
+            "borderLower": 7978
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "D1",
+            "borderTop": 24502,
+            "borderUpper": 12370,
+            "borderNormal": 2820,
+            "borderLower": 2812
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "E1",
+            "borderTop": 4549,
+            "borderUpper": 1998,
+            "borderNormal": 235,
+            "borderLower": 235
+          }
         ]
       }
     },
     "24": {
-      "latestDate": "2026-12-31",
+      "latestDate": "2027-01-01",
       "byDate": {
         "2026-07-29": [
           {
@@ -64683,11 +64837,165 @@
             "borderNormal": 294,
             "borderLower": 294
           }
+        ],
+        "2027-01-01": [
+          {
+            "date": "2027-01-01",
+            "rank": "S6",
+            "borderTop": 1890793,
+            "borderUpper": 1851586,
+            "borderNormal": 544711,
+            "borderLower": 382674
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S5",
+            "borderTop": 2137132,
+            "borderUpper": 1387935,
+            "borderNormal": 740136,
+            "borderLower": 621678
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S4",
+            "borderTop": 1638648,
+            "borderUpper": 1076607,
+            "borderNormal": 387566,
+            "borderLower": 39502
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S3",
+            "borderTop": 1393055,
+            "borderUpper": 1006702,
+            "borderNormal": 540213,
+            "borderLower": 186918
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S2",
+            "borderTop": 1158949,
+            "borderUpper": 922784,
+            "borderNormal": 464620,
+            "borderLower": 356031
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "S1",
+            "borderTop": 924843,
+            "borderUpper": 695160,
+            "borderNormal": 394456,
+            "borderLower": 327294
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "A3",
+            "borderTop": 828458,
+            "borderUpper": 617500,
+            "borderNormal": 348390,
+            "borderLower": 333999
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "A2",
+            "borderTop": 732074,
+            "borderUpper": 539841,
+            "borderNormal": 291443,
+            "borderLower": 94094
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "A1",
+            "borderTop": 574550,
+            "borderUpper": 445434,
+            "borderNormal": 251333,
+            "borderLower": 250543
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "B3",
+            "borderTop": 536083,
+            "borderUpper": 403080,
+            "borderNormal": 208761,
+            "borderLower": 2973
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "B2",
+            "borderTop": 491088,
+            "borderUpper": 354766,
+            "borderNormal": 177014,
+            "borderLower": 176502
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "B1",
+            "borderTop": 365833,
+            "borderUpper": 271965,
+            "borderNormal": 146484,
+            "borderLower": 83531
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "C3",
+            "borderTop": 277828,
+            "borderUpper": 198447,
+            "borderNormal": 89400,
+            "borderLower": 89232
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "C2",
+            "borderTop": 210247,
+            "borderUpper": 140809,
+            "borderNormal": 64567,
+            "borderLower": 44088
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "C1",
+            "borderTop": 142234,
+            "borderUpper": 89754,
+            "borderNormal": 41002,
+            "borderLower": 32872
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "D3",
+            "borderTop": 100595,
+            "borderUpper": 58012,
+            "borderNormal": 19546,
+            "borderLower": 19456
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "D2",
+            "borderTop": 47963,
+            "borderUpper": 28613,
+            "borderNormal": 8675,
+            "borderLower": 8569
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "D1",
+            "borderTop": 23102,
+            "borderUpper": 13224,
+            "borderNormal": 3798,
+            "borderLower": 3771
+          },
+          {
+            "date": "2027-01-01",
+            "rank": "E1",
+            "borderTop": 6905,
+            "borderUpper": 2249,
+            "borderNormal": 266,
+            "borderLower": 265
+          }
         ]
       }
     },
     "13": {
-      "latestDate": "2026-12-30",
+      "latestDate": "2026-12-31",
       "byDate": {
         "2026-07-28": [
           {
@@ -96874,9 +97182,163 @@
             "borderNormal": 255,
             "borderLower": 252
           }
+        ],
+        "2026-12-31": [
+          {
+            "date": "2026-12-31",
+            "rank": "S6",
+            "borderTop": 2577426,
+            "borderUpper": 1299433,
+            "borderNormal": 779953,
+            "borderLower": 738260
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "S5",
+            "borderTop": 1985249,
+            "borderUpper": 1271048,
+            "borderNormal": 685916,
+            "borderLower": 657588
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "S4",
+            "borderTop": 1522192,
+            "borderUpper": 832198,
+            "borderNormal": 555444,
+            "borderLower": 494000
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "S3",
+            "borderTop": 1294053,
+            "borderUpper": 779953,
+            "borderNormal": 451266,
+            "borderLower": 443271
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "S2",
+            "borderTop": 1076584,
+            "borderUpper": 688203,
+            "borderNormal": 424218,
+            "borderLower": 342057
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "S1",
+            "borderTop": 859116,
+            "borderUpper": 645756,
+            "borderNormal": 242520,
+            "borderLower": 120620
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "A3",
+            "borderTop": 769581,
+            "borderUpper": 573615,
+            "borderNormal": 286237,
+            "borderLower": 275388
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "A2",
+            "borderTop": 680047,
+            "borderUpper": 501475,
+            "borderNormal": 270731,
+            "borderLower": 22019
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "A1",
+            "borderTop": 533717,
+            "borderUpper": 413778,
+            "borderNormal": 235093,
+            "borderLower": 22019
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "B3",
+            "borderTop": 497984,
+            "borderUpper": 374433,
+            "borderNormal": 193925,
+            "borderLower": 186399
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "B2",
+            "borderTop": 456187,
+            "borderUpper": 329553,
+            "borderNormal": 164433,
+            "borderLower": 164362
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "B1",
+            "borderTop": 339834,
+            "borderUpper": 252636,
+            "borderNormal": 136074,
+            "borderLower": 1668
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "C3",
+            "borderTop": 258083,
+            "borderUpper": 197839,
+            "borderNormal": 85773,
+            "borderLower": 6713
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "C2",
+            "borderTop": 195305,
+            "borderUpper": 130802,
+            "borderNormal": 59979,
+            "borderLower": 3676
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "C1",
+            "borderTop": 132507,
+            "borderUpper": 83375,
+            "borderNormal": 38088,
+            "borderLower": 35313
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "D3",
+            "borderTop": 101481,
+            "borderUpper": 53889,
+            "borderNormal": 21350,
+            "borderLower": 21110
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "D2",
+            "borderTop": 48451,
+            "borderUpper": 26953,
+            "borderNormal": 8014,
+            "borderLower": 7651
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "D1",
+            "borderTop": 22397,
+            "borderUpper": 10852,
+            "borderNormal": 1900,
+            "borderLower": 1753
+          },
+          {
+            "date": "2026-12-31",
+            "rank": "E1",
+            "borderTop": 4133,
+            "borderUpper": 2230,
+            "borderNormal": 311,
+            "borderLower": 309
+          }
         ]
       }
     }
   },
-  "updatedAt": "2027-01-01T20:37:22"
+  "updatedAt": "2027-01-02T10:05:25"
 }
